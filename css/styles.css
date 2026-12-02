@@ -598,9 +598,16 @@ progress {
   content: "— ";
 }
 
+.img-static {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: top;
+}
+
 .img-fluid {
   max-width: 100%;
-  height: auto;
+  max-height: 500px;
 }
 
 .img-thumbnail {
@@ -10966,6 +10973,17 @@ html {
   font-size: 1.5rem;
   color: #6c757d;
 }
+
+.hero-image {
+/* This selector controls the "hero image" class. You may need to change "hero.jpg" name/format to match your asset, or vice-versa */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("assets/img/waving.jpg");
+    height: 100%;
+    background-attachment: fixed;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+  }
 
 .masthead {
   padding-top: calc(6rem + 74px);
